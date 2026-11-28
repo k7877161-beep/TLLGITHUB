@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "Player",
+    "maps": [
+        {
+            "name": "Look",
+            "id": "ce241dbe-e640-4135-8f04-9751936d0f70",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "d404c7d2-8195-4dda-b914-93bf54e64914",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "44b2eea8-633d-4128-84de-f114cb58c703",
+                    "path": "<Mouse>/delta",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
